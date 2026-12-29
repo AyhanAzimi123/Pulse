@@ -1,0 +1,6 @@
+{
+  "name": "Pulse",
+  "description": "Offline SMS-based expense tracker for Iranian bank messages — complete Kotlin & Jetpack Compose Android project with interactive preview.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}

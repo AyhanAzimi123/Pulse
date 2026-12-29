@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">پالس</string>
+
+    <string name="nav_summary">گزارش ماهانه</string>
+    <string name="nav_settings">تنظیمات</string>
+    <string name="action_back">بازگشت</string>
+    <string name="action_cancel">انصراف</string>
+    <string name="action_delete">حذف</string>
+    <string name="action_clear">پاک کردن</string>
+    <string name="action_scan_sms">اسکن پیام‌ها</string>
+    <string name="action_open_settings">باز کردن تنظیمات</string>
+    <string name="action_delete_transaction">حذف تراکنش</string>
+
+    <string name="unit_toman">تومان</string>
+    <string name="unit_rial">ریال</string>
+
+    <string name="label_today">امروز</string>
+    <string name="today_spend_label">هزینه امروز</string>
+    <string name="empty_ledger_message">تراکنشی نیست</string>
+    <string name="scan_progress_label">در حال بررسی پیام‌ها: %1$s از %2$s</string>
+    <string name="error_scan_failed">خواندن پیام‌ها انجام نشد. دسترسی پیامک را بررسی کنید</string>
+    <string name="error_export_failed">ذخیره فایل انجام نشد. دوباره تلاش کنید</string>
+
+    <string name="summary_prev_month">ماه قبل</string>
+    <string name="summary_next_month">ماه بعد</string>
+    <string name="summary_total_spent">مجموع هزینه</string>
+    <string name="summary_total_received">مجموع دریافتی</string>
+    <string name="summary_net">خالص</string>
+    <string name="summary_by_category">تفکیک دسته‌ها</string>
+    <string name="empty_month_message">در این ماه هزینه‌ای ثبت نشده</string>
+
+    <string name="detail_title">جزئیات تراکنش</string>
+    <string name="detail_not_found">تراکنش پیدا نشد</string>
+    <string name="detail_direction">نوع</string>
+    <string name="detail_bank">بانک</string>
+    <string name="detail_account_mask">حساب یا کارت</string>
+    <string name="detail_balance">مانده</string>
+    <string name="detail_date">زمان</string>
+    <string name="detail_sender">فرستنده</string>
+    <string name="detail_category">دسته‌بندی</string>
+    <string name="detail_raw_sms">متن پیامک</string>
+    <string name="direction_debit">برداشت</string>
+    <string name="direction_credit">واریز</string>
+    <string name="confirm_delete_body">این تراکنش حذف شود؟</string>
+
+    <string name="settings_currency_unit">واحد نمایش</string>
+    <string name="settings_notification_buttons">دکمه‌های دسته‌بندی در اعلان</string>
+    <string name="settings_rescan_inbox">اسکن دوباره پیام‌ها</string>
+    <string name="settings_ignored_count">پیام‌های نادیده گرفته‌شده: %1$s</string>
+    <string name="settings_export_csv">خروجی CSV</string>
+    <string name="export_csv_done">ذخیره شد: %1$s (%2$s ردیف)</string>
+    <string name="settings_clear_all">پاک کردن همه داده‌ها</string>
+    <string name="confirm_clear_all_body">تمام تراکنش‌ها و لاگ‌های محلی پاک شوند؟</string>
+
+    <string name="permission_rationale_body">برای ثبت خودکار تراکنش‌ها روی دستگاه، دسترسی خواندن و دریافت پیامک لازم است</string>
+    <string name="permission_rationale_button">ادامه</string>
+    <string name="permission_denied_body">دسترسی پیامک فعال نیست. آن را از تنظیمات برنامه فعال کنید</string>
+    <string name="permission_restricted_settings_hint">در تنظیمات برنامه گزینه Allow restricted settings را فعال کنید و دوباره اجازه دهید</string>
+
+    <string name="notification_channel_name">تراکنش‌های بانکی</string>
+    <string name="notification_channel_description">اعلان تراکنش‌های شناسایی‌شده از پیامک‌های بانکی</string>
+</resources>

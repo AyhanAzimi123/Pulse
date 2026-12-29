@@ -1,0 +1,3 @@
+-keep class ir.pulse.app.data.model.** { *; }
+-keep class ir.pulse.app.data.db.** { *; }
+-dontwarn kotlin.reflect.**
